@@ -5,9 +5,10 @@ Welcome to the aulahtml5_css3 wiki!
  <html lang-“pt-br”>
   <head>
   <meta charsed-“UTF-8”>
-  <tittle> Minha Pagina <ittle>
+  <tittle> Minha Pagina <tittle>
 
  <body>
+
  <nav>
   <p> Minha Pagina <\p>
 <ul>
@@ -93,7 +94,10 @@ Entre em contato com nossa equipe
 <p> <a> herf= “mail to: joezeraline@gmail.com” <\a> <\p>
 
 <footer>
-<p>Desenvolvido por Regina Florencio</p>
+
+<p>
+Desenvolvido por Regina Florencio </p>
+
 </footer> 
 
 </body>
