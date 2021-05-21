@@ -5,10 +5,11 @@ Welcome to the aulahtml5_css3 wiki!
  <html lang-“pt-br”>
   <head>
   <meta charsed-“UTF-8”>
-  <tittle> Minha Pagina <tittle>
+  <tittle> Minha Pagina </tittle>
+   <link rel="styleseeth" tye="text/css" href="https://github.com/ReginaL10/aulahtml5_css3/wiki/CSS-3">
+</head>
 
  <body>
-
  <nav>
   <p> Minha Pagina <\p>
 <ul>
