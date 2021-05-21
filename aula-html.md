@@ -91,15 +91,17 @@ Nosso time trabalha com muita qualidade e empenho para entregar o melhor produto
 Entre em contato com nossa equipe
 <\p>
 <div>
- <img src=”img \ email.png” width 30 px>
+ <img src=”img \ email.png” width 30 px class= "logo">
 <p> <a> herf= “mail to: joezeraline@gmail.com” <\a> <\p>
+<p><a href=
+</div>
 
 <footer>
 
 <p>
 Desenvolvido por Regina Florencio </p>
 
-</footer> 
+</footer> Tel "1299999999"> (12)99999-9999</a></p>
 
 </body>
 
