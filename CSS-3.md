@@ -16,8 +16,8 @@ h2{
 p{
   font- size:18px;
 }
-
 img {
 margin-bottom:20px;
+width:300px;
 }
 
