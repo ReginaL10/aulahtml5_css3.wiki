@@ -37,10 +37,10 @@ oferecemos o desenvolvimento dos melhores sites e app para sua empresa
 Oferecemos os melhores serviços em desenvolvimento de sites e aplicativos
 </p>
 <div>
-<img src ="img/site.jpg"width"300px">
+<img src ="img/site.jpg"width"300px" class="img_padrão>
  </div>
 <div>
-<img src="img/app.jg" width"300px>
+<img src="img/app.jg" width"300px class="img_padão>
 </div>
 </section>
 
