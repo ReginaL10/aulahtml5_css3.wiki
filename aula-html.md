@@ -1,5 +1,5 @@
 Welcome to the aulahtml5_css3 wiki!
-
+git add.{
 <DOCTYPE html>
 
  <html lang-“pt-br”>
@@ -114,3 +114,4 @@ https://github.com/ReginaL10/aulahtml5
 regina_lucia-@hotmail.com
 
 
+}
